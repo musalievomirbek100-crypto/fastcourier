@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Курьер жолда</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="tracking-page">
+
+    <div class="tracking-header">
+      <a href="index.html">←</a>
+      <h2>Курьер жолда</h2>
+    </div>
+
+    <div class="map-box">
+      <img src="almaty-map.png" alt="Almaty map">
+      <div class="map-pin">📍</div>
+    </div>
+
+    <div class="tracking-card">
+
+      <div class="courier-info">
+        <img src="alisher.png" alt="courier">
+
+        <div>
+          <h3>Алишер Т.</h3>
+          <p>Курьер</p>
+        </div>
+
+        <button>☎</button>
+      </div>
+
+      <div class="tracking-details">
+
+        <div>
+          <span>📍</span>
+        <p>
+  Жеткізу адресі<br>
+  <b id="trackingAddress"></b>
+</p>
+        </div>
+
+        <div>
+          <span>⏱</span>
+          <p>Жету уақыты<br><b>12 мин</b></p>
+        </div>
+
+      </div>
+
+      <button class="track-btn" onclick="trackAlert()">Курьерді бақылау</button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

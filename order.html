@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма заказа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="phone-page">
+
+    <h1 class="form-title">Форма заказа</h1>
+
+    <div class="mobile-form">
+
+      <label>Адрес</label>
+     <input id="orderAddress" type="text" placeholder="Введите адрес доставки">
+
+      <label>Телефон</label>
+    <input id="orderPhone" type="text" placeholder="+7 (___) ___ __ __">
+
+      <label>Комментарий</label>
+    <textarea id="orderComment" placeholder="Комментарий"></textarea>
+
+      <label>Төлем түрі</label>
+      <div class="payment">
+        Kaspi<br>
+        Наличные<br>
+        Карта
+      </div>
+
+     <button onclick="saveOrder()">
+  Подтвердить заказ
+</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

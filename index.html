@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FastCourier</title>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="loader">
+  <div class="loader-box">
+    <h2>FastCourier</h2>
+    <p>Жүктелуде...</p>
+  </div>
+</div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">FastCourier</div>
+
+    <nav>
+  <a href="index.html">Главная</a>
+  <a href="order.html">Заказ</a>
+  <a href="tracking.html">Отследить</a>
+  <a href="login.html">Login</a>
+</nav>
+<button class="dark-toggle">🌙</button>
+    <button class="login-btn" onclick="window.location.href='order.html'">
+   Тапсырыс беру
+  </button>  
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+
+      <h1>Жылдам курьерлік жеткізу</h1>
+
+      <p>
+        30 минут ішінде қала бойынша сенімді жеткізу қызметі
+      </p>
+
+      <a href="order.html" class="main-btn">Тапсырыс беру</a>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="courier.png" alt="courier">
+
+    </div>
+
+  </section>
+
+  <!-- ORDER -->
+
+  <section class="order-box" id="order">
+
+    <input type="text" placeholder="Қайдан">
+    <input type="text" placeholder="Қайда">
+    <input type="text" placeholder="+7 (...)">
+
+    <button onclick="sendOrder()">Жіберу</button>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section class="features">
+
+    <div class="card">
+      <h3>⚡ Жылдамдық</h3>
+      <p>30 минут ішінде жеткізу</p>
+    </div>
+
+    <div class="card">
+      <h3>🛡 Қауіпсіздік</h3>
+      <p>Сенімді қызмет</p>
+    </div>
+
+    <div class="card">
+      <h3>📍 Карта бойынша</h3>
+      <p>Барлық аудан</p>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="about">
+
+    <img src="courier.png" alt="">
+
+    <div>
+
+      <h2>Біз туралы</h2>
+
+      <p>
+        FastCourier — Қазақстан бойынша заманауи жеткізу сервисі.
+      </p>
+
+      <div class="stats">
+
+        <div>
+          <h3>1000+</h3>
+          <span>Клиент</span>
+        </div>
+
+        <div>
+          <h3>500+</h3>
+          <span>Жеткізу</span>
+        </div>
+
+        <div>
+          <h3>30 мин</h3>
+          <span>Орташа уақыт</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <footer>
+  <div>
+    <h3>FastCourier</h3>
+    <p>+7 777 123 45 67</p>
+    <p>info@fastcourier.kz</p>
+    <p>instagram: @fastcourier</p>
+  </div>
+
+  <div class="footer-links">
+   <a href="index.html" class="active">Home</a>
+<a href="order.html">Order</a>
+<a href="tracking.html">Tracking</a>
+<a href="courier.html">Courier</a>
+<a href="flow.html">Flow</a>
+<a href="onboarding.html">Onboarding</a>
+  </div>
+
+  <div class="footer-info">
+    <p>Жұмыс уақыты</p>
+    <p>08:00 - 22:00</p>
+    <p>Күн сайын</p>
+  </div>
+</footer>
+  <script src="script.js"></script>
+  <div id="popup" class="popup">
+  ✅ Тапсырыс қабылданды
+</div>
+<div class="bottom-menu">
+<a href="index.html">🏠</a>
+
+  <a href="active-orders.html">📦</a>
+
+  <a href="wallet.html">💰</a>
+
+  <a href="profile.html">👤</a>
+
+  <a href="admin.html">⚙️</a>
+  <a href="more.html">➕</a>
+</div>
+
+</body>
+</html>

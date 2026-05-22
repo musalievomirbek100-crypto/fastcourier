@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Актив заказдар</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">FastCourier</div>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="order.html">Заказ</a>
+    <a href="tracking.html">Отследить</a>
+    <a href="courier.html">Курьер</a>
+  </nav>
+</header>
+
+<div class="orders-page">
+
+  <h1>Актив заказдар</h1>
+
+  <div class="status-tabs">
+
+<button class="active-tab" data-filter="all">Все</button>
+
+<button data-filter="new">Новые</button>
+
+<button data-filter="way">В пути</button>
+
+<button data-filter="done">Доставлено</button>
+
+</div>
+
+<div id="ordersContainer"></div>
+</div>
+
+<script src="script.js"></script>
+  
+</body> 
+</html>
